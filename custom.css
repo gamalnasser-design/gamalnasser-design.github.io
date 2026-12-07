@@ -1,0 +1,7 @@
+/* small live fixes, loaded after the site */
+@media(max-width:700px){
+ body.wopen #gm{display:block!important;bottom:2px;width:31px;height:48px;z-index:125;transform:none!important;left:auto;right:62px}
+ body.wopen #gmc{width:31px;height:48px}
+ body.wopen .bub{bottom:58px;left:auto!important;right:-54px}
+ body.wopen .bub::after{left:auto;right:64px;transform:none}
+}
