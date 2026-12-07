@@ -5,3 +5,7 @@
  body.wopen .bub{bottom:58px;left:auto!important;right:-54px}
  body.wopen .bub::after{left:auto;right:64px;transform:none}
 }
+/* SPIRIT: 16:9 slides, show the whole slide */
+#bgrid .proj:has(img[src*="work/spirit/"]) .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+#bgrid .shots .tile img[src*="work/spirit/"]{aspect-ratio:16/9;object-fit:cover}
+@media(max-width:700px){#bgrid .proj:has(img[src*="work/spirit/"]) .shots{grid-template-columns:minmax(0,1fr)}}
