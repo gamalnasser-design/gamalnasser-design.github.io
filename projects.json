@@ -2,8 +2,32 @@
   "posters": [],
   "branding": [
     {
+      "name": "ATHAR",
+      "kind": "Cold brew coffee · Logo & identity",
+      "images": [
+        "work/athar/12121.jpg",
+        "work/athar/bulbfish-craft-bag-mockup.jpg",
+        "work/athar/Circle-Sticker-2.jpg",
+        "work/athar/Sticker-Mockup.jpg",
+        "work/athar/1.jpg",
+        "work/athar/Sticker.png",
+        "work/athar/0122.jpg",
+        "work/athar/11.jpg"
+      ]
+    }
+  ],
+  "folders": [
+    {
+      "id": "spirit",
       "name": "SPIRIT",
       "kind": "Café · Brand identity & logo concepts",
+      "icon": "folder-red",
+      "pos": [
+        0.04,
+        0.55
+      ],
+      "wide": true,
+      "gm": "SPIRIT! Kol 7aga leeha spirit… 7atta el slides di.",
       "images": [
         "work/spirit/spirit-01.jpg",
         "work/spirit/spirit-02.jpg",
@@ -17,20 +41,6 @@
         "work/spirit/spirit-10.jpg",
         "work/spirit/spirit-11.jpg",
         "work/spirit/spirit-12.jpg"
-      ]
-    },
-    {
-      "name": "ATHAR",
-      "kind": "Cold brew coffee · Logo & identity",
-      "images": [
-        "work/athar/12121.jpg",
-        "work/athar/bulbfish-craft-bag-mockup.jpg",
-        "work/athar/Circle-Sticker-2.jpg",
-        "work/athar/Sticker-Mockup.jpg",
-        "work/athar/1.jpg",
-        "work/athar/Sticker.png",
-        "work/athar/0122.jpg",
-        "work/athar/11.jpg"
       ]
     }
   ],
