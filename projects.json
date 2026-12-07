@@ -2,6 +2,24 @@
   "posters": [],
   "branding": [
     {
+      "name": "SPIRIT",
+      "kind": "Café · Brand identity & logo concepts",
+      "images": [
+        "work/spirit/spirit-01.jpg",
+        "work/spirit/spirit-02.jpg",
+        "work/spirit/spirit-03.jpg",
+        "work/spirit/spirit-04.jpg",
+        "work/spirit/spirit-05.jpg",
+        "work/spirit/spirit-06.jpg",
+        "work/spirit/spirit-07.jpg",
+        "work/spirit/spirit-08.jpg",
+        "work/spirit/spirit-09.jpg",
+        "work/spirit/spirit-10.jpg",
+        "work/spirit/spirit-11.jpg",
+        "work/spirit/spirit-12.jpg"
+      ]
+    },
+    {
       "name": "ATHAR",
       "kind": "Cold brew coffee · Logo & identity",
       "images": [
@@ -17,6 +35,14 @@
     }
   ],
   "logos": [
+    {
+      "img": "work/spirit/spirit-logo.png",
+      "name": "SPIRIT"
+    },
+    {
+      "img": "work/spirit/spirit-logo-maze.png",
+      "name": "SPIRIT · Maze"
+    },
     {
       "img": "work/athar/Asset%201.png",
       "name": "ATHAR"
